@@ -2,11 +2,20 @@ canvas{
     border: 3px solid #000;
     margin: 0 auto;
     display: block;
+    height: 100vh;
+    height: 100dvh;
+    width: auto;
+    max-width: 100vw;
+}
+
+html, body{
+    height: 100%;
 }
 
 body{
-    background-color: #BA2BAC;
+    background-color: #64B980;
     overflow: hidden;
+    margin: 0;
 }
 
 *, *::after, *::before{
