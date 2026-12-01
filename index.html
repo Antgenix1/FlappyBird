@@ -6,38 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Flappy Bird</title>
     <link href="flayout.css" rel="stylesheet"/>
-
-    <script defer src="help.js"></script>
 </head>
 <body>
-
-
     
     <div id='game'>
     <div id="game-object">
     <div id="questp">
-        <button id='quest' data-modal-target="#modal">&quest;</button>
-            <div class="modal" id="modal">
-                <div class="modal-header">
-                    <div class="title">Spielanleitung</div>
-                    <button data-close-button class="close-button">&times;</button>
-                </div>
-                <div class="modal-body">
-                    Hallo mein Name ist Birdie ich erkläre dir wie das Spiel funktioniert!<br>
-                    <br>
-                    Wenn du die Leertaste|Klickst<br>
-                    Dann werde ich in die Höhe steigen.<br>
-                    <br>
-                    Falls du nichts tust werde ich in die Tiefe fallen.<br>
-                    Ich hoffe du tust das nicht.<br>
-                    <br>
-                    Dein Ziel ist es mich zwischen den Rohren hindurch zu manövrieren.<br>
-                    Dabei sollst du möglichst viele Punkte holen.<br>
-                    <br>
-                    Es ist vorbei sobald du mich in eines der Rohre hinein manövrierst oder nichts tust.
-                </div>
-            </div>
-            <div id="overlay"></div>
+        <div id="overlay"></div>
     </div>
         <canvas id="can" width="350" height="550"></canvas>
         
